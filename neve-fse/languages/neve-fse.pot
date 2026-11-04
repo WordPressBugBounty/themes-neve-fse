@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-03-31T11:22:18+00:00\n"
+"POT-Creation-Date: 2026-11-04T09:02:28+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: neve-fse\n"
@@ -55,91 +55,115 @@ msgstr ""
 msgid "You appear to be running the Neve FSE theme from source code. Please finish installation by running %s."
 msgstr ""
 
-#: inc/Admin.php:97
+#: inc/Admin.php:98
 msgid "Dismiss"
 msgstr ""
 
-#: inc/Admin.php:98
+#: inc/Admin.php:99
 msgid "Neve FSE recommends"
 msgstr ""
 
-#: inc/Admin.php:99
-#: inc/Admin.php:327
+#: inc/Admin.php:100
+#: inc/Admin.php:328
 msgid "Learn More"
 msgstr ""
 
 #. translators: %s: FSE Design Pack:
-#: inc/Admin.php:102
+#: inc/Admin.php:103
 #, php-format
 msgid "%s Access a collection of 40+ layout patterns ready to import to your website"
 msgstr ""
 
-#: inc/Admin.php:225
+#: inc/Admin.php:226
 msgid "Neve FSE Logo"
 msgstr ""
 
-#: inc/Admin.php:227
+#: inc/Admin.php:228
 msgid "We value your feedback"
 msgstr ""
 
-#: inc/Admin.php:229
+#: inc/Admin.php:230
 msgid "Thank you for trying Neve FSE. We would love to hear your thoughts on how we can enhance and improve the theme even further. Would you mind taking a moment to share your insights through a quick survey?"
 msgstr ""
 
-#: inc/Admin.php:234
+#: inc/Admin.php:235
 msgid "Take the survey"
 msgstr ""
 
-#: inc/Admin.php:238
+#: inc/Admin.php:239
 msgid "Maybe later"
 msgstr ""
 
-#: inc/Admin.php:290
+#: inc/Admin.php:291
 msgid "Activating"
 msgstr ""
 
-#: inc/Admin.php:291
+#: inc/Admin.php:292
 msgid "Installing"
 msgstr ""
 
-#: inc/Admin.php:292
+#: inc/Admin.php:293
 msgid "Done"
 msgstr ""
 
-#: inc/Admin.php:300
+#: inc/Admin.php:301
 msgid "Otter Blocks preview"
 msgstr ""
 
 #. translators: %s: Otter Blocks
-#: inc/Admin.php:306
+#: inc/Admin.php:307
 #, php-format
 msgid "Power up your website building experience with %s!"
 msgstr ""
 
-#: inc/Admin.php:310
+#: inc/Admin.php:311
 msgid "Otter is a Gutenberg Blocks page builder plugin that adds extra functionality to the WordPress Block Editor (also known as Gutenberg) for a better page building experience without the need for traditional page builders."
 msgstr ""
 
 #. translators: %s: Otter Blocks
-#: inc/Admin.php:320
+#: inc/Admin.php:321
 #, php-format
 msgid "Activate %s"
 msgstr ""
 
 #. translators: %s: Otter Blocks
-#: inc/Admin.php:322
+#: inc/Admin.php:323
 #, php-format
 msgid "Install & Activate %s"
 msgstr ""
 
 #. translators: 1. Number of free licenses, 2. The price of the product.
-#: inc/Admin.php:578
+#: inc/Admin.php:583
 #, php-format
 msgid "You’re using Neve FSE, and the team behind it is celebrating Black Friday by giving away %1$s licences of Otter Pro. A powerful block collection worth %2$s, with advanced blocks, custom CSS, animations, and WooCommerce integration. Claim yours before they run out."
 msgstr ""
 
-#: inc/Admin.php:579
+#: inc/Admin.php:584
 msgid "Get Otter Pro free"
+msgstr ""
+
+#: inc/Admin.php:606
+msgid "switch your site's style"
+msgstr ""
+
+#: inc/Admin.php:607
+msgid "rearrange your header"
+msgstr ""
+
+#: inc/Admin.php:608
+msgid "drop a ready-made section into any page"
+msgstr ""
+
+#: inc/Admin.php:611
+msgid "Switch my site to the Neve FSE style variation with the dark palette."
+msgstr ""
+
+#: inc/Admin.php:612
+msgid "Put the site logo on the left of my header and the navigation on the right."
+msgstr ""
+
+#: inc/Admin.php:613
+msgid "Add a testimonials pattern from my theme to the bottom of the About page."
 msgstr ""
 
 #: inc/Block_Patterns.php:62
